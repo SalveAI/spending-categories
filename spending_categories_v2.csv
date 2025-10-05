@@ -1,0 +1,128 @@
+match_text,match_type,category,priority,notes
+bigbasket,contains,Groceries & Essentials,1,Online grocery
+blinkit,contains,Groceries & Essentials,1,Online grocery
+zepto,contains,Groceries & Essentials,1,Online grocery
+instamart,contains,Groceries & Essentials,1,Swiggy Instamart
+jiomart,contains,Groceries & Essentials,1,Reliance online grocery
+amazon pantry,contains,Groceries & Essentials,1,Amazon grocery
+amazon fresh,contains,Groceries & Essentials,1,Amazon grocery
+dmart,contains,Groceries & Essentials,1,Supermarket chain
+reliance fresh,contains,Groceries & Essentials,1,Supermarket chain
+reliance smart,contains,Groceries & Essentials,1,Supermarket chain
+nilgiris,contains,Groceries & Essentials,1,Regional supermarket
+spencers,contains,Groceries & Essentials,1,Supermarket chain
+star bazaar,contains,Groceries & Essentials,1,Supermarket chain
+more supermarket,contains,Groceries & Essentials,1,Supermarket chain
+natures basket,contains,Groceries & Essentials,1,Premium grocery store
+\bsuper\s?market\b,regex,Groceries & Essentials,2,Generic supermarket pattern
+\bmart\b,regex,Groceries & Essentials,2,Local stores with 'Mart' in name
+\bdepartmental\s+store(s)?\b,regex,Groceries & Essentials,2,Departmental stores
+\bkirana\b,regex,Groceries & Essentials,2,Kirana shops
+\bprovision(s)?\b,regex,Groceries & Essentials,2,Provision stores
+\bbazaa?r\b,regex,Groceries & Essentials,2,Bazaar/Bazar
+\bdaily\s+needs\b,regex,Groceries & Essentials,2,Daily needs shops
+\bration\b,regex,Groceries & Essentials,2,Ration shops
+\bgrocer(y|ies)?\b,regex,Groceries & Essentials,2,Grocery keyword
+amul,contains,Groceries & Essentials,1,Dairy
+aavin,contains,Groceries & Essentials,1,Dairy
+nandini,contains,Groceries & Essentials,1,Dairy
+milky mist,contains,Groceries & Essentials,1,Dairy
+\bmilk\s+(booth|parlou?r)\b,regex,Groceries & Essentials,2,Milk parlour
+\borganic\b,regex,Groceries & Essentials,2,Organic stores
+\bfruit(s)?\b|\bveg(etables)?\b|\bmandi\b|\bgreen\s+grocer\b,regex,Groceries & Essentials,2,Produce markers
+\bbutcher\b|\bmeat\s+shop\b|\bfish\s+(market|stall)\b,regex,Groceries & Essentials,2,Meat/fish shops
+\bbakery\b|\bbakes\b|\bcake\s+shop\b,regex,Groceries & Essentials,2,Bakery (grocery context)
+\brestaurant\b,regex,Dining & Restaurants,1,Generic dining keyword
+\bhotel\b,regex,Dining & Restaurants,1,Generic dining keyword
+\bmess\b,regex,Dining & Restaurants,1,Generic dining keyword
+\bbhavan\b,regex,Dining & Restaurants,1,Generic dining keyword
+\bcanteen\b,regex,Dining & Restaurants,1,Generic dining keyword
+\bdarshini\b,regex,Dining & Restaurants,1,Generic dining keyword
+\brasoi\b,regex,Dining & Restaurants,1,Generic dining keyword
+\badda\b,regex,Dining & Restaurants,1,Generic dining keyword
+\bbistro\b,regex,Dining & Restaurants,1,Generic dining keyword
+\blounge\b,regex,Dining & Restaurants,1,Generic dining keyword
+\bfood court\b,regex,Dining & Restaurants,1,Generic dining keyword
+\bfood plaza\b,regex,Dining & Restaurants,1,Generic dining keyword
+\bfood junction\b,regex,Dining & Restaurants,1,Generic dining keyword
+cafe,regex,Dining & Restaurants,1,Cafe/tea/coffee
+coffee,regex,Dining & Restaurants,1,Cafe/tea/coffee
+tea shop,regex,Dining & Restaurants,1,Cafe/tea/coffee
+chai point,regex,Dining & Restaurants,1,Cafe/tea/coffee
+chai adda,regex,Dining & Restaurants,1,Cafe/tea/coffee
+\bbiryani\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bidli\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bidly\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bdosa\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bdosai\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bthali\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bkebab\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bshawarma\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bmomo\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bsandwich\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bchaat\b,regex,Dining & Restaurants,1,Cuisine/food item
+\blassi\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bjuice\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bice cream\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bkulfi\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bgelato\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bpizzeria\b,regex,Dining & Restaurants,1,Cuisine/food item
+\bgrill\b,regex,Dining & Restaurants,1,Cuisine/food item
+\btandoor\b,regex,Dining & Restaurants,1,Cuisine/food item
+domino,regex,Dining & Restaurants,1,Chains and regional giants
+pizza hut,regex,Dining & Restaurants,1,Chains and regional giants
+kfc,regex,Dining & Restaurants,1,Chains and regional giants
+mcdonald,regex,Dining & Restaurants,1,Chains and regional giants
+subway,regex,Dining & Restaurants,1,Chains and regional giants
+barbeque nation,regex,Dining & Restaurants,1,Chains and regional giants
+starbucks,regex,Dining & Restaurants,1,Chains and regional giants
+cafe coffee day,regex,Dining & Restaurants,1,Chains and regional giants
+ccd,regex,Dining & Restaurants,1,Chains and regional giants
+a2b,regex,Dining & Restaurants,1,Chains and regional giants
+saravana,regex,Dining & Restaurants,1,Chains and regional giants
+sangeetha,regex,Dining & Restaurants,1,Chains and regional giants
+murugan,regex,Dining & Restaurants,1,Chains and regional giants
+swiggy,contains,Online Food Delivery,1,Food delivery aggregator
+zomato,contains,Online Food Delivery,1,Food delivery aggregator
+ubereats,contains,Online Food Delivery,1,Food delivery aggregator
+\bpetrol\b|\bdiesel\b,regex,Fuel,1,Fuel keywords
+\bindian\s*oil\b|\bioc\b|\bbpcl\b|\bhpcl\b|\bbharat\s*petroleum\b,regex,Fuel,1,Oil companies
+\bshell\b|\bnayara\b|\bessar\b,regex,Fuel,1,Private fuel brands
+\bcng\b,regex,Fuel,1,CNG stations
+\bev\s*charging\b|\bcharge\s*zone\b|\btata\s*power\b|\bstatiq\b|\bather\s*grid\b|\bjio-?bp\b,regex,Fuel,1,EV charging
+\birctc\b|\brailway\b,regex,Transport,1,Indian Railways
+\bmetro\b,regex,Transport,1,Metro services
+\buber\b|\bola\b|\brapido\b|\bnamma\s*yatri\b,regex,Transport,1,Cabs/autos
+\btravels\b|\btourist\b|\btransport(s)?\b|\broadways\b|\bvrL\b|\bparveen\b|\bsrs\b|\bkpn\b|\bkesineni\b|\bnational\b|\buniversal\b|\broyal\b|\bgreen(?:line)?\b|\borange\b,regex,Transport,1,Private bus operators
+\bindigo\b|\bvistara\b|\bspicejet\b|\bair\s*india\b|\bakasa\b|\bairasia\b|\bemirates\b|\bqatar\b|\betihad\b|\bsingapore\s*airlines\b|\blufthansa\b|\bair\s*france\b|\bbritish\s*airways\b,regex,Transport,1,Airlines
+\bredbus\b|\bmakemytrip\b|\byatra\b|\bgoibibo\b|\beasemytrip\b|\bcleartrip\b|\bpaytm\s*travel\b,regex,Transport,1,Booking platforms
+\btneb\b|\bbescom\b|\bbses\b|\bc(?!h)esc\b|\bmseb\b|\btorrent\s*power\b|\badani\s*electricity\b|\btata\s*power\b|\bwbse?dcl\b|\bapdcl\b,regex,Bills & Utilities,1,Electricity providers
+\bwater\s*board\b|\bmetro\s*water\b|\bjal\s*board\b|\bbwssb\b|\bcmwssb\b|\bhyd\s*water\b|\bdjb\b,regex,Bills & Utilities,1,Water boards
+\bindane\b|\bhp\s*gas\b|\bbharat\s*gas\b|\bpng\b|\bmahanagar\s*gas\b|\badani\s*gas\b|\bgurjarat\s*gas\b,regex,Bills & Utilities,1,Gas providers
+\bairtel\b|\bjio\b|\bvodafone\b|\bvi\b|\bbsnl\b|\bmtnl\b,regex,Bills & Utilities,1,Mobile operators
+\bfiber\b|\bfiber(net)?\b|\bbroadband\b|\bhathway\b|\brailwire\b|\bexcitel\b|\bspectra\b|\basianet\b|\balliance\b|\bjio\s*fiber\b|\bairtel\s*xstream\b,regex,Bills & Utilities,1,Broadband providers
+\btata\s*play\b|\btata\s*sky\b|\bsun\s*direct\b|\bdishtv\b|\bd2h\b|\bairtel\s*dth\b,regex,Bills & Utilities,1,DTH providers
+\bfastag\b,regex,Bills & Utilities,1,FASTag recharges/payments
+\binsurance\b|\blic\b|\bhdfc\s*life\b|\bsbi\s*life\b|\bicici\s*pru\b|\bstar\s*health\b|\backo\b|\bdigit\b|\bicici\s*lombard\b|\bhdfc\s*ergo\b,regex,Bills & Utilities,1,Insurance payments
+\bproperty\s*tax\b|\bcorporation\s*tax\b|\bmunicipal(ity)?\b|\bpanchayat\b|\bsewerage\b|\bgarbage\b|\bdrainage\b,regex,Bills & Utilities,1,Property/local taxes
+\bmygate\b|\bnobroker(hood)?\b|\bapnacomplex\b|\bmaintenance\s*fee\b|\brwa\b,regex,Bills & Utilities,1,Housing maintenance
+\bnetflix\b|\bprime\s*video\b|\bhotstar\b|\bsonyliv\b|\bzee5\b|\bjio\s*cinema\b|\bapple\s*tv\b|\baha\b|\bhoichoi\b|\beros\s*now\b|\bsun\s*nxt\b|\bfancode\b|\bcricbuzz\s*plus\b,regex,Subscriptions,1,OTT video
+\bspotify\b|\bapple\s*music\b|\bwynk\b|\bjio\s*saavn\b|\bgaana\b|\bamazon\s*music\b,regex,Subscriptions,1,Music streaming
+\baudible\b|\bstorytel\b|\bkuku\s*fm\b|\bpocket\s*fm\b,regex,Subscriptions,1,Audiobooks/podcasts
+\bkindle\b|\bthe\s*hindu\b|\btoi\+\b|\bet\s*prime\b|\bmint\b|\bbusiness\s*standard\b,regex,Subscriptions,1,News/reading
+\bgoogle\s*one\b|\bicloud\b|\bmicrosoft\s*365\b|\bdropbox\b|\bcanva\b|\bfigma\b|\badobe\b|\bgrammarly\b|\bnotion\b|\bzoom\b|\bchatgpt\b,regex,Subscriptions,1,Productivity SaaS
+\bcult\.?fit\b|\bhealthifyme\b|\bcalm\b|\bheadspace\b|\bcoursera\b|\budemy\b|\bskillshare\b|\bbyju\b|\bunacademy\b|\bduolingo\b|\bcambly\b|\bupgrad\b,regex,Subscriptions,1,Learning/lifestyle
+\bplay\s*pass\b|\bxbox\b|\bplaystation\b|\bsteam\b|\btinder\b|\bbumble\b|\bmatrimony\b|\bastrology\b|\bastroyogi\b|\bastrotalk\b,regex,Subscriptions,1,Gaming/dating/matrimony/astrology
+\bamazon\b|\bflipkart\b|\bajio\b|\bmyntra\b|\bmeesho\b|\btata\s*cliq\b|\bnykaa\b|\bpurplle\b|\bfirstcry\b|\bpepperfry\b|\burban\s*ladder\b|\blenskart\b|\bzivame\b|\bbewakoof\b|\bclovia\b,regex,E-commerce,1,Online marketplaces & niche e-com
+\bpantaloons\b|\bshoppers\s*stop\b|\blifestyle\b|\bwestside\b|\bmax\b|\breliance\s*trends\b|\bnalli\b|\bpothys\b|\brmkv\b|\bchennai\s*silks\b|\btanishq\b|\bkalyan\b|\bmalabar\b|\bcaratlane\b|\bbluestone\b,regex,Shopping & Lifestyle,1,Fashion & jewelry retail
+\bcroma\b|\breliance\s*digital\b|\bvijay\s*sales\b|\bpoorvika\b|\bsangeetha\b|\bapple\s*store\b|\bsamsung\b|\bxiaomi\b|\boneplus\b,regex,Shopping & Lifestyle,1,Electronics & mobiles retail
+\bikea\b|\bhome\s*town\b|\bhome\s*centre\b|\bchumbak\b|\bfab\s*india\b|\bd'?decor\b|\bfurniture\b|\bmattress\b|\blighting\b|\belectricals\b,regex,Shopping & Lifestyle,1,Home & décor retail
+\bsephora\b|\bhealth\s*&\s*glow\b|\bbody\s*shop\b|\bpharmacy\b|\bchemist\b|\bapollo\s*pharmacy\b|\bmedplus\b|\bsalon\b|\bspa\b,regex,Shopping & Lifestyle,1,"Beauty, pharmacies, salons"
+\bcrossword\b|\bsapna\b|\bhigginbothams\b|\bhamleys\b|\btoys\s*r\s*us\b|\bdecathlon\b|\bnike\b|\badidas\b|\bpets?\b|\bpet\s*shop\b,regex,Shopping & Lifestyle,1,"Books, toys, sports, pets"
+\bUPI\/P2P\b,regex,Personal Transfers,3,Explicit UPI peer-to-peer transfer
+\bP2P\b,regex,Personal Transfers,3,Generic P2P token
+\bself\s*transfer\b|\bto\s*self\b|\bown\s*account\b|\bself\s*account\b,regex,Personal Transfers,3,Transfers to own accounts
+\bIMPS\b|\bNEFT\b|\bRTGS\b,regex,Personal Transfers,4,Bank transfer rails (fallback)
+\b[a-z0-9.\-_]+@(okaxis|oksbi|okhdfcbank|ybl|upi|ibl|icici|axisbank|idfcbank|yesbank|kotak|sbi|hdfcbank|paytm)\b,regex,Personal Transfers,4,VPA domain patterns typical of P2P recipients
+\bto\s+(mom|mother|dad|father|amma|appa|anna|akka|bhai|behen|didi|bhaiya|bhabhi|wife|husband|son|daughter|friend)\b,regex,Personal Transfers,3,Family/friend transfers
+"\bto\s+[A-Za-z][A-Za-z .'\-]{2,}\b",regex,Personal Transfers,5,Name-based fallback; overridden by merchant matches
